@@ -3,6 +3,7 @@
 A 3D driving prototype built with **Unity and C#** as part of the Unity Learn **Junior Programmer / Create with Code** course (Unit 1 — Player Control).
 
 Drive a vehicle down a road, steer around obstacles, and get a feel for basic player control in Unity.
+![Gameplay](screenshots/gameplay-driving-simulator.jpg)
 
 ## How to play
 
